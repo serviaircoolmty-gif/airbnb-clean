@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — AIRBNB CLEAN</title>
+  <meta name="description" content="Contáctanos hoy mismo para agendar el servicio de limpieza de tu Airbnb en Monterrey. WhatsApp al 818 200 3017, respuesta rápida garantizada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- BACKGROUND DECORATIONS -->
+  <div class="glow-orb one"></div>
+  <div class="glow-orb two"></div>
+  <div class="grid-pattern"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-brand">
+          <img class="nav-logo-img" src="assets/logo.png" alt="Airbnb Clean Logo">
+          <span class="nav-logo-text">AIRBNB <span>CLEAN</span></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li>
+            <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="nav-cta-btn" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+        <button class="mobile-toggle" id="mobileOpen" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="cobertura.html">Cobertura</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="btn btn-wa" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="reveal">Contáctanos</h1>
+      <p class="reveal reveal-delay-1">Programa tus limpiezas o resuelve tus dudas en segundos.</p>
+    </div>
+  </header>
+
+  <!-- CONTACT LAYOUT -->
+  <main class="container" style="padding-bottom: 100px; position:relative; z-index:3;">
+    <div class="contact-layout">
+      
+      <!-- FORM COLUMN -->
+      <section class="glass-card contact-card-info reveal">
+        <h2 class="section-title" style="font-size: 24px; margin-bottom: 12px;">Envíanos un mensaje</h2>
+        <p style="color: var(--text-muted); margin-bottom: 24px; font-size: 15px;">
+          Completa el formulario y te redirigirá a WhatsApp con un mensaje pre-formateado.
+        </p>
+
+        <form id="contactForm">
+          <div class="contact-form-group">
+            <label for="contactName">Nombre completo *</label>
+            <input type="text" id="contactName" class="contact-input" placeholder="Ej. Juan Pérez" required>
+          </div>
+          <div class="contact-form-group">
+            <label for="contactEmail">Correo electrónico (Opcional)</label>
+            <input type="email" id="contactEmail" class="contact-input" placeholder="Ej. juan@correo.com">
+          </div>
+          <div class="contact-form-group">
+            <label for="contactPhone">Teléfono de contacto *</label>
+            <input type="tel" id="contactPhone" class="contact-input" placeholder="Ej. 81 8200 3017" required>
+          </div>
+          <div class="contact-form-group">
+            <label for="contactMessage">Mensaje o detalles de tu propiedad *</label>
+            <textarea id="contactMessage" class="contact-input" placeholder="Detalles de tu Airbnb (habitaciones, ubicación, frecuencia)..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-wa" style="width: auto; min-width: 240px; padding: 12px 28px; font-size: 15px; margin: 10px auto 0; display: flex;">
+            <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: #fff; margin-right: 8px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+            Enviar por WhatsApp
+          </button>
+        </form>
+
+        <div class="contact-quick-info">
+          <div class="quick-info-item">
+            <div class="quick-info-icon">📞</div>
+            <div class="quick-info-text">
+              <span>Teléfono / WhatsApp:</span><br>
+              <strong><a href="https://wa.me/528182003017" target="_blank">818 200 3017</a></strong>
+            </div>
+          </div>
+          <div class="quick-info-item">
+            <div class="quick-info-icon">📍</div>
+            <div class="quick-info-text">
+              <span>Ubicación:</span><br>
+              <strong>Monterrey y ZMM</strong>
+            </div>
+          </div>
+          <div class="quick-info-item">
+            <div class="quick-info-icon">⏰</div>
+            <div class="quick-info-text">
+              <span>Disponibilidad:</span><br>
+              <strong>Horarios 24/7 (Incluso de noche)</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FLYER COLUMN -->
+      <aside class="glass-card flyer-card reveal reveal-delay-2">
+        <div class="flyer-img-wrap" style="aspect-ratio: auto !important;">
+          <img src="assets/publicidad.png" alt="Publicidad Oficial Airbnb Clean" style="height: auto !important; display: block !important; object-fit: contain !important;">
+        </div>
+        <h3>Folleto de Servicios</h3>
+        <p>
+          Revisa nuestras promociones y características de servicio en alta resolución.
+        </p>
+        <a href="assets/publicidad.png" target="_blank" class="btn btn-outline" style="width: auto; min-width: 240px; padding: 12px 28px; font-size: 15px; margin: 0 auto; display: inline-flex;">Ver folleto en alta calidad</a>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo-img" src="assets/logo.png" alt="Airbnb Clean Logo">
+        <span class="footer-brand-text">AIRBNB <span>CLEAN</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="cobertura.html">Cobertura</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="https://wa.me/528182003017" target="_blank">WhatsApp</a>
+      </div>
+      <p>&copy; 2026 AIRBNB CLEAN &middot; Monterrey &middot; Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WA FAB -->
+  <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="wa-fab" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="assets/main.js"></script>
+</body>
+</html>

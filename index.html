@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIRBNB CLEAN — Limpieza Profesional de Renta Corta en Monterrey</title>
+  <meta name="description" content="Servicio profesional y premium de limpieza especializada para Airbnb, departamentos y casas en Monterrey. Horarios nocturnos, personal de confianza y resultados de 5 estrellas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- BACKGROUND DECORATIONS -->
+  <div class="glow-orb one"></div>
+  <div class="glow-orb two"></div>
+  <div class="glow-orb three"></div>
+  <div class="grid-pattern"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-brand">
+          <img class="nav-logo-img" src="assets/logo.png" alt="Airbnb Clean Logo">
+          <span class="nav-logo-text">AIRBNB <span>CLEAN</span></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li>
+            <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="nav-cta-btn" target="_blank">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+        <button class="mobile-toggle" id="mobileOpen" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="cobertura.html">Cobertura</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="btn btn-wa" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge reveal">
+            <div class="pulse"></div>
+            Disponibles ahora en toda la ZMM
+          </div>
+          <h1 class="hero-title reveal reveal-delay-1">
+            Limpieza de <br>
+            <span class="gradient-text">alto nivel</span> para tu Airbnb
+          </h1>
+          <p class="hero-subtitle reveal reveal-delay-2">
+            Servicio profesional y de confianza de limpieza para propiedades de renta corta, hogares y departamentos en Monterrey. Resultados que garantizan reseñas de 5 estrellas.
+          </p>
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="btn btn-primary" target="_blank">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+              Escríbenos por WhatsApp
+            </a>
+            <a href="servicios.html" class="btn btn-outline">Nuestros Servicios</a>
+          </div>
+          <div class="hero-stats reveal reveal-delay-3">
+            <div class="hero-stat">
+              <div class="hero-stat-value">24/7</div>
+              <div class="hero-stat-label">Disponibilidad</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">ZMM</div>
+              <div class="hero-stat-label">Cobertura local</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">5★</div>
+              <div class="hero-stat-label">Calificación de Anfitriones</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="hero-img-wrap">
+            <img src="assets/hero_apartment.png" alt="Apartamento moderno de lujo en Monterrey">
+          </div>
+          <div class="floating-card fc-1">
+            <div class="fc-icon night">🌙</div>
+            <div class="fc-text">Servicio nocturno<small>Disponible 24/7</small></div>
+          </div>
+          <div class="floating-card fc-2">
+            <div class="fc-icon star">⭐</div>
+            <div class="fc-text">5 estrellas<small>Reseñas garantizadas</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trust-strip">
+    <div class="container trust-inner">
+      <div class="trust-label">Limpieza especializada para las mejores plataformas</div>
+      <div class="trust-logos">
+        <div class="trust-item"><span>🏡</span> Airbnb</div>
+        <div class="trust-item"><span>🏠</span> VRBO</div>
+        <div class="trust-item"><span>🔑</span> Booking.com</div>
+        <div class="trust-item"><span>🏢</span> Renta Corta</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO SECTION (GRID DE ALTO IMPACTO) -->
+  <section class="bento-section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal">Por qué elegirnos</div>
+        <h2 class="section-title reveal reveal-delay-1">Efectividad y Confianza 5 Estrellas</h2>
+        <p class="section-subtitle reveal reveal-delay-2">Consolidamos estándares de calidad premium, flexibilidad operativa y la mejor reputación para tus propiedades.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Tarjeta Bento 1 (Grande): Servicios Destacados -->
+        <div class="bento-card w-8 glass-card bc-main reveal">
+          <div>
+            <div class="bc-icon">✨</div>
+            <h3>Tu propiedad siempre impecable</h3>
+            <p>Nos encargamos del proceso completo de sanitización, tendido de camas con estándares hoteleros, reposición de suministros y atención minuciosa al detalle antes de cada check-in.</p>
+          </div>
+          <a href="servicios.html" class="btn btn-outline" style="align-self: flex-start; padding: 12px 24px; font-size: 14px;">
+            Ver detalle de servicios
+          </a>
+        </div>
+
+        <!-- Tarjeta Bento 2 (Mediana): Servicio Nocturno -->
+        <div class="bento-card w-4 glass-card bc-stars reveal reveal-delay-1">
+          <div class="night-stars mini"></div>
+          <div>
+            <div class="bc-stars-header">🌙</div>
+            <h3>Disponibilidad Nocturna</h3>
+            <p>Flexibilidad de horarios para adaptarnos a tus check-ins y check-outs de madrugada o de último momento.</p>
+          </div>
+          <span class="bc-stars-tag">OPERANDO 24/7</span>
+        </div>
+
+        <!-- Tarjeta Bento 3 (Mediana): Testimonio 1 -->
+        <div class="bento-card w-4 glass-card bc-testimonial reveal">
+          <div>
+            <div class="bc-test-stars">★★★★★</div>
+            <p class="bc-test-quote">"Manejo 4 propiedades y ellos se coordinan perfecto con mi calendario. El servicio nocturno es un verdadero salvavidas."</p>
+          </div>
+          <div class="bc-test-user">
+            <div class="bc-test-avatar">CR</div>
+            <div>
+              <div class="bc-test-name">Carlos R.</div>
+              <div class="bc-test-role">Administrador &middot; Valle Oriente</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Bento 4 (Mediana): Testimonio 2 -->
+        <div class="bento-card w-4 glass-card bc-testimonial reveal reveal-delay-1">
+          <div>
+            <div class="bc-test-stars">★★★★★</div>
+            <p class="bc-test-quote">"Desde que contraté a Airbnb Clean mis calificaciones de limpieza subieron notablemente. Son sumamente puntuales y detallistas."</p>
+          </div>
+          <div class="bc-test-user">
+            <div class="bc-test-avatar">AG</div>
+            <div>
+              <div class="bc-test-name">Ana G.</div>
+              <div class="bc-test-role">Anfitriona &middot; San Pedro</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Bento 5 (Mediana): Cobertura Rápida -->
+        <div class="bento-card w-4 glass-card bc-coverage reveal reveal-delay-2">
+          <div class="bc-cov-top">
+            <h3>Zonas de Servicio</h3>
+            <p>Cubrimos los principales municipios del área metropolitana.</p>
+            <div class="bc-cov-list">
+              <span class="bc-cov-tag">San Pedro</span>
+              <span class="bc-cov-tag">Monterrey Centro</span>
+              <span class="bc-cov-tag">Valle Oriente</span>
+              <span class="bc-cov-tag">Cumbres</span>
+              <span class="bc-cov-tag">San Nicolás</span>
+            </div>
+          </div>
+          <a href="cobertura.html" class="btn btn-outline" style="padding: 10px 20px; font-size: 12px; align-self: flex-start;">
+            Ver cobertura completa
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO OPERATIVO -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-label reveal">Cómo Operamos</div>
+        <h2 class="section-title reveal reveal-delay-1">Simplicidad en cada Reserva</h2>
+        <p class="section-subtitle reveal reveal-delay-2">Un flujo automatizado e inteligente diseñado para anfitriones ocupados.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-num">01</div>
+          <h4>Envías tu Solicitud</h4>
+          <p>Escríbenos por WhatsApp para configurar los detalles y requerimientos de tu propiedad.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-num">02</div>
+          <h4>Sincronizamos Agenda</h4>
+          <p>Nos adaptamos a las fechas de entrada y salida de tus huéspedes para coordinar las visitas.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <h4>Limpieza a Fondo</h4>
+          <p>Nuestro equipo especializado ejecuta la limpieza y reposición según los estándares exigidos.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-num">04</div>
+          <h4>Huésped Feliz</h4>
+          <p>Tus huéspedes entran a un espacio reluciente, garantizándote calificaciones de 5 estrellas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN NOCTURNA REDISEÑADA -->
+  <section class="night">
+    <div class="night-glow"></div>
+    <div class="night-stars"></div>
+    <div class="container night-content">
+      <div class="night-icon-wrap reveal">🌙</div>
+      <h2 class="reveal reveal-delay-1">Operación Continua 24/7</h2>
+      <p class="reveal reveal-delay-2">
+        Entendemos la dinámica del hospedaje moderno. Ofrecemos cobertura total en horarios nocturnos y de madrugada para resolver reservas inmediatas, cancelaciones imprevistas o check-ins anticipados.
+      </p>
+      <a href="https://wa.me/528182003017?text=Hola%2C%20necesito%20servicio%20en%20horario%20nocturno" class="btn btn-wa reveal reveal-delay-3" target="_blank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+        Agendar Servicio Nocturno
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>¿Listo para mejorar la experiencia de tus huéspedes?</h2>
+        <p>Escríbenos hoy mismo y recibe atención personalizada directa para configurar tus servicios de limpieza.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="btn btn-white" target="_blank">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+            Chatea con nosotros
+          </a>
+        </div>
+        <div class="cta-phone">
+          <div class="cta-phone-icon">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#fff"/></svg>
+          </div>
+          818 200 3017
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo-img" src="assets/logo.png" alt="Airbnb Clean Logo">
+        <span class="footer-brand-text">AIRBNB <span>CLEAN</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="cobertura.html">Cobertura</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="https://wa.me/528182003017" target="_blank">WhatsApp</a>
+      </div>
+      <p>&copy; 2026 AIRBNB CLEAN &middot; Monterrey &middot; Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WA FAB -->
+  <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza" class="wa-fab" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="assets/main.js"></script>
+</body>
+</html>
